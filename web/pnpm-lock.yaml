@@ -3664,8 +3664,8 @@ packages:
       encoding:
         optional: true
 
-  node-forge@1.4.4:
-    resolution: {integrity: sha512-T6VRRpF3+czIGcXW/LOeoD7Ej28d8CF1UMEAbJyJRUtYMvyXAgxUPW2kbUibumvV9LiUQAznJOFyeYclzSJMMg==}
+  node-forge@1.5.0:
+    resolution: {integrity: sha512-tgu4P1sZf7VLoFb6MYApMTG1R2wEItBN7GFtY180fgwO7ePGH7yIzRK97YsRiRJJZZTwEFOHnz+naCvz8DJgMQ==}
     engines: {node: '>= 6.13.0'}
 
   node-gyp-build@4.8.4:
@@ -5096,6 +5096,9 @@ packages:
 
   vue-component-type-helpers@3.3.14:
     resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+
+  vue-component-type-helpers@3.4.5:
+    resolution: {integrity: sha512-Q3SRybg6VB/BWGXDKKjoDNm0N8zyzOB7R00ctW13ePfE5FXU0OQupaNucmXFuMU4aQEzW4p7gvcsvbV1yFbX7A==}
 
   vue-demi@0.14.10:
     resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
@@ -7009,7 +7012,7 @@ snapshots:
       storybook: 9.1.21(@testing-library/dom@10.4.2)(supports-color@10.2.2)
       type-fest: 2.19.0
       vue: 3.5.45(typescript@5.9.3)
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.5
 
   '@swc/helpers@0.5.24': {}
 
@@ -9120,7 +9123,7 @@ snapshots:
       h3: 1.15.11
       http-shutdown: 1.2.2
       jiti: 2.7.0
-      node-forge: 1.4.4
+      node-forge: 1.5.0
       pathe: 2.0.3
       std-env: 4.3.0
       tinyclip: 0.1.15
@@ -9398,7 +9401,7 @@ snapshots:
     dependencies:
       whatwg-url: 5.0.0
 
-  node-forge@1.4.4: {}
+  node-forge@1.5.0: {}
 
   node-gyp-build@4.8.4: {}
 
@@ -11008,6 +11011,8 @@ snapshots:
   vue-component-type-helpers@2.2.12: {}
 
   vue-component-type-helpers@3.3.14: {}
+
+  vue-component-type-helpers@3.4.5: {}
 
   vue-demi@0.14.10(vue@3.5.45(typescript@5.9.3)):
     dependencies:
